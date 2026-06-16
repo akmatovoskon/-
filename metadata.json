@@ -1,0 +1,6 @@
+{
+  "name": "Elit Chach Tarach",
+  "description": "Премиалдык чач тарачтын кызматтарын көрсөтүү жана онлайн жазылуу тиркемеси.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
